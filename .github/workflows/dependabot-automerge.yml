@@ -13,5 +13,6 @@ permissions:
   statuses: read
 jobs:
   automerge:
+    if: github.actor == 'dependabot[bot]'
     uses: Egoushka/ci/.github/workflows/dependabot-automerge.yml@v1
     secrets: inherit
