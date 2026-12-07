@@ -1,16 +1,25 @@
 version: 2
 updates:
-  - package-ecosystem: nuget
-    directory: "/"
-    schedule:
-      interval: weekly
-    groups:
-      all:
-        patterns: ["*"]
   - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-    groups:
-      all:
-        patterns: ["*"]
+    directory: /
+    schedule: { interval: weekly }
+    cooldown: { default-days: 6 }
+    commit-message: { prefix: ci }
+  - package-ecosystem: nuget
+    directories:
+      - /
+      - /samples/NotesApp
+      - /src/Handrail
+      - /src/Handrail.Analyzers
+      - /src/Handrail.AspNetCore
+      - /src/Handrail.Generators
+      - /tests/Handrail.Server.Tests
+      - /tests/Handrail.Tests
+    schedule: { interval: weekly }
+    cooldown: { default-days: 6 }
+    commit-message: { prefix: build }
+  - package-ecosystem: dotnet-sdk
+    directory: /
+    schedule: { interval: weekly }
+    cooldown: { default-days: 6 }
+    commit-message: { prefix: build }
