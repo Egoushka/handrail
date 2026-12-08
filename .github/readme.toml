@@ -1,0 +1,22 @@
+# README system (Egoushka/ci readme-kit): the banner, the promise line and the demo are drawn from this file.
+name = "handrail"
+promise = "Turns C# methods into WebMCP tools for ASP.NET Core, with the JSON Schema and the server-side safety checks generated from one attribute."
+kind = "library"
+tags = ["C# / .NET 8 + 10", "ASP.NET Core", "WebMCP", "source generator"]
+
+# Recorded against samples/NotesApp running on localhost:5080 (the same app the Quickstart builds and starts).
+[demo]
+title = "the sample app: the tools it registers, one generated schema, a direct call refused"
+cols = 84
+
+[[demo.step]]
+cmd = "curl -s localhost:5080/ | grep -o '\"name\":\"[a-z_]*\"'"
+
+[[demo.step]]
+cmd = "curl -s localhost:5080/ | grep -o '\"name\":\"delete_note\".\\{0,198\\}'"
+
+[[demo.step]]
+cmd = "curl -s -w ' [%{http_code}]\\n' -H 'Content-Type: application/json' -d '{\"id\":\"3f2504e0-4f89-11d3-9a0c-0305e82c3301\"}' localhost:5080/_webmcp/invoke/delete_note"
+
+[quickstart]
+image = "mcr.microsoft.com/dotnet/sdk:10.0"
