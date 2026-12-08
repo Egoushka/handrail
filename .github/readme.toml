@@ -7,7 +7,7 @@ tags = ["C# / .NET 8 + 10", "ASP.NET Core", "WebMCP", "source generator"]
 # Recorded against samples/NotesApp running on localhost:5080 (the same app the Quickstart builds and starts).
 [demo]
 title = "the sample app: the tools it registers, one generated schema, a direct call refused"
-cols = 84
+cols = 60
 
 [[demo.step]]
 cmd = "curl -s localhost:5080/ | grep -o '\"name\":\"[a-z_]*\"'"
