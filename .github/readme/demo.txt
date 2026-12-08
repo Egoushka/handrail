@@ -1,0 +1,9 @@
+$ curl -s localhost:5080/ | grep -o '"name":"[a-z_]*"'
+"name":"add_note"
+"name":"delete_note"
+"name":"get_note"
+"name":"search_notes"
+$ curl -s localhost:5080/ | grep -o '"name":"delete_note".\{0,198\}'
+"name":"delete_note","title":"Delete note","description":"Permanently delete a note.","inputSchema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"}},"required":["id"],"additionalProperties":false}
+$ curl -s -w ' [%{http_code}]\n' -H 'Content-Type: application/json' -d '{"id":"3f2504e0-4f89-11d3-9a0c-0305e82c3301"}' localhost:5080/_webmcp/invoke/delete_note
+{"ok":false,"error":{"code":"antiforgery","message":"Antiforgery validation failed."}} [403]
