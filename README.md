@@ -100,6 +100,8 @@ minimal-API `WithWebMcpTool`, a testing package.
 
 ## Docs
 
+Full guide: [hrabovskyi.online/projects/handrail/docs/](https://hrabovskyi.online/projects/handrail/docs/)
+
 - [docs/security.md](docs/security.md): the security model and its limits
 - [docs/analyzers.md](docs/analyzers.md): diagnostics
 - [docs/releasing.md](docs/releasing.md): how a tag becomes a NuGet release
