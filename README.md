@@ -37,6 +37,10 @@ dotnet add package Handrail.AspNetCore --prerelease
 `Handrail.AspNetCore` brings `Handrail` (the attribute, source generator and analyzers) with it. Targets net8.0 and
 net10.0.
 
+First run: copy [examples/hello/Program.cs](examples/hello/Program.cs) into a new empty `Microsoft.NET.Sdk.Web` project,
+run it, and open `/_webmcp/runtime.js`. Handrail has no `doctor` command (it is a library); to see what you run,
+use `dotnet list package` and put its `Handrail` lines in a bug report.
+
 ## Use
 
 ```csharp
