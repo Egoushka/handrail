@@ -20,7 +20,7 @@ page as the signed-in user without a second description of the method that can d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/demo-dark.svg">
-  <img alt="Terminal recording: the sample app: the tools it registers, one generated schema, a direct call refused" src=".github/readme/demo-light.svg">
+  <img alt="Terminal recording: the sample app: its tools, a schema, a refused call" src=".github/readme/demo-light.svg">
 </picture>
 
 <sub>A real run against <a href="samples/NotesApp">samples/NotesApp</a>, built and started as in the Quickstart: the four

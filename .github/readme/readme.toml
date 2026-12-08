@@ -6,7 +6,7 @@ tags = ["C# / .NET 8 + 10", "ASP.NET Core", "WebMCP", "source generator"]
 
 # Recorded against samples/NotesApp running on localhost:5080 (the same app the Quickstart builds and starts).
 [demo]
-title = "the sample app: the tools it registers, one generated schema, a direct call refused"
+title = "the sample app: its tools, a schema, a refused call"
 cols = 60
 
 [[demo.step]]
