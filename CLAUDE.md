@@ -6,6 +6,8 @@ WebMCP library for ASP.NET Core and Blazor. Spec: `research/specs/agent-ready/we
 ## Commands
 
 - Build and test: `dotnet test Handrail.slnx`. JS runtime tests: `node --test src/Handrail.AspNetCore/runtime/webmcp.runtime.test.mjs`.
+
+Dev builds skip the Roslyn analyzers when `DOTNET_FAST_COMPILE=1` (the devbox `dotnet` shim sets it outside CI); `DOTNET_FAST_COMPILE=0 dotnet build` runs them locally. CI always runs them.
 - Box memory is tight: `MSBUILDDISABLENODEREUSE=1 DOTNET_CLI_USE_MSBUILD_SERVER=0 UseSharedCompilation=false`, and
   kill leftover `dotnet` processes afterwards. CI is the real gate.
 - Warnings are errors. Public API needs no XML docs (CS1591 is off) but say why in comments, not what.
