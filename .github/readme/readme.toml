@@ -19,4 +19,4 @@ cmd = "curl -s localhost:5080/ | grep -o '\"name\":\"delete_note\".\\{0,198\\}'"
 cmd = "curl -s -w ' [%{http_code}]\\n' -H 'Content-Type: application/json' -d '{\"id\":\"3f2504e0-4f89-11d3-9a0c-0305e82c3301\"}' localhost:5080/_webmcp/invoke/delete_note"
 
 [quickstart]
-image = "mcr.microsoft.com/dotnet/sdk:11.0"
+image = "mcr.microsoft.com/dotnet/sdk:10.0"
